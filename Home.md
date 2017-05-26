@@ -7,6 +7,7 @@ Biggest issue is that the USB stack isn't setting the configuration of the devic
 Likely this will need a patch in the kernel, but implementing a workaround in the scripts would be nice.
 
 In devd.conf:
+
     # Tytera MD-390 and related radios
     notify 200 {
             match "system"          "USB";
